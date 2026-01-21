@@ -1,0 +1,21 @@
+Jarvis is a local AI assistant that supports both voice and text interaction, built using Streamlit, Vosk (offline speech-to-text), and a backend LLM service (RAG + Ollama + Pinecone).
+
+The project provides:
+
+A web-based UI (text + voice)
+
+A terminal-based always-listening voice assistant
+
+Offline STT and local TTS support
+
+Backend-agnostic LLM integration via HTTP API
+
+User (Voice/Text)
+        ↓
+   Vosk STT (Offline)
+        ↓
+ Backend API (LLM + RAG)
+        ↓
+   TTS (pyttsx3 / Windows Speech)
+        ↓
+     Audio Response
